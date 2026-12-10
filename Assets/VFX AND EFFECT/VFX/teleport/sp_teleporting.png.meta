@@ -1,0 +1,951 @@
+fileFormatVersion: 2
+guid: 8b172893a73376046a5280e1673d76a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5558018776054107077
+    second: sp_teleporting_0
+  - first:
+      213: -7013360850687556153
+    second: sp_teleporting_1
+  - first:
+      213: 4334121593300475962
+    second: sp_teleporting_2
+  - first:
+      213: 4251227767618923904
+    second: sp_teleporting_3
+  - first:
+      213: 3695391217995823608
+    second: sp_teleporting_4
+  - first:
+      213: 553826594887280656
+    second: sp_teleporting_5
+  - first:
+      213: 5631152153707429901
+    second: sp_teleporting_6
+  - first:
+      213: -4327050836131929749
+    second: sp_teleporting_7
+  - first:
+      213: -1140236707364673072
+    second: sp_teleporting_8
+  - first:
+      213: -6065563794532716998
+    second: sp_teleporting_9
+  - first:
+      213: 4815628365823686664
+    second: sp_teleporting_10
+  - first:
+      213: -8145061448178737763
+    second: sp_teleporting_11
+  - first:
+      213: -3410984336901415579
+    second: sp_teleporting_12
+  - first:
+      213: -5736792422861724449
+    second: sp_teleporting_13
+  - first:
+      213: -6558530601677036580
+    second: sp_teleporting_14
+  - first:
+      213: 8375921732759413803
+    second: sp_teleporting_15
+  - first:
+      213: 8786322292500869573
+    second: sp_teleporting_16
+  - first:
+      213: -6047073808356263147
+    second: sp_teleporting_17
+  - first:
+      213: -1641425611206379731
+    second: sp_teleporting_18
+  - first:
+      213: -413823439614156023
+    second: sp_teleporting_19
+  - first:
+      213: -2769471984529144671
+    second: sp_teleporting_20
+  - first:
+      213: 4602906355651720342
+    second: sp_teleporting_21
+  - first:
+      213: 2313975203853388192
+    second: sp_teleporting_22
+  - first:
+      213: 1806521171229817332
+    second: sp_teleporting_23
+  - first:
+      213: 5375357385658486693
+    second: sp_teleporting_24
+  - first:
+      213: 1044583679279541132
+    second: sp_teleporting_25
+  - first:
+      213: -3701633269302237083
+    second: sp_teleporting_26
+  - first:
+      213: -6398008244307623453
+    second: sp_teleporting_27
+  - first:
+      213: -6831004435523408512
+    second: sp_teleporting_28
+  - first:
+      213: 3657477526196408635
+    second: sp_teleporting_29
+  - first:
+      213: -3210683838179832898
+    second: sp_teleporting_30
+  - first:
+      213: -2376375589034081850
+    second: sp_teleporting_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sp_teleporting_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 145
+        width: 73
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb08a111ac022d40800000000000000
+      internalID: 5558018776054107077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c50325f6798bae90800000000000000
+      internalID: -7013360850687556153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 145
+        width: 76
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30660e30a4e52c30800000000000000
+      internalID: 4334121593300475962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_3
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 145
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08de33471256ffa30800000000000000
+      internalID: 4251227767618923904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_4
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 138
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f93db6dbbaa84330800000000000000
+      internalID: 3695391217995823608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_5
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 127
+        width: 36
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018ab6f8a569fa700800000000000000
+      internalID: 553826594887280656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_6
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 130
+        width: 50
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0048e57c0fd52e40800000000000000
+      internalID: 5631152153707429901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 90
+        width: 85
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61ac43b03a33f3c0800000000000000
+      internalID: -4327050836131929749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_8
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 144
+        width: 42
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9eaa181c01d20f0800000000000000
+      internalID: -1140236707364673072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_9
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 81
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e28689dd9c2dba0800000000000000
+      internalID: -6065563794532716998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_10
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 101
+        width: 82
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80837330c7c84d240800000000000000
+      internalID: 4815628365823686664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_11
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 115
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dd39b64cde6fe80800000000000000
+      internalID: -8145061448178737763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 117
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56dd19851dfb9a0d0800000000000000
+      internalID: -3410984336901415579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_13
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 95
+        width: 83
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4ac2dafa1d260b0800000000000000
+      internalID: -5736792422861724449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_14
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 62
+        width: 22
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3e2869a2b6bf4a0800000000000000
+      internalID: -6558530601677036580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_15
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24699b30704d3470800000000000000
+      internalID: 8375921732759413803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_16
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 100
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c13c96b2994fe970800000000000000
+      internalID: 8786322292500869573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_17
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 50
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b3b5af86a741ca0800000000000000
+      internalID: -6047073808356263147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_18
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 35
+        width: 19
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27b0de6a1c7839e0800000000000000
+      internalID: -1641425611206379731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_19
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 59
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903611236cdc14af0800000000000000
+      internalID: -413823439614156023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_20
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 1
+        width: 23
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a48eb247ebd099d0800000000000000
+      internalID: -2769471984529144671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_21
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 3
+        width: 41
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 694320771fec0ef30800000000000000
+      internalID: 4602906355651720342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_22
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 39
+        width: 12
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a94ebc1034ec1020800000000000000
+      internalID: 2313975203853388192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_23
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 59
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f930621f6d021910800000000000000
+      internalID: 1806521171229817332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_24
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 6
+        width: 32
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af42f8ff0b199a40800000000000000
+      internalID: 5375357385658486693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_25
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 6
+        width: 21
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ba0a5625b1f7e00800000000000000
+      internalID: 1044583679279541132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_26
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 30
+        width: 26
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 568e876572821acc0800000000000000
+      internalID: -3701633269302237083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_27
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1
+        width: 30
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e106006665b537a0800000000000000
+      internalID: -6398008244307623453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_28
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d628978a56331a0800000000000000
+      internalID: -6831004435523408512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_29
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 14
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3159e29e68f1c230800000000000000
+      internalID: 3657477526196408635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_30
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb04336f0c5173d0800000000000000
+      internalID: -3210683838179832898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sp_teleporting_31
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c1c6ba0efa650fd0800000000000000
+      internalID: -2376375589034081850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sp_teleporting_0: 5558018776054107077
+      sp_teleporting_1: -7013360850687556153
+      sp_teleporting_10: 4815628365823686664
+      sp_teleporting_11: -8145061448178737763
+      sp_teleporting_12: -3410984336901415579
+      sp_teleporting_13: -5736792422861724449
+      sp_teleporting_14: -6558530601677036580
+      sp_teleporting_15: 8375921732759413803
+      sp_teleporting_16: 8786322292500869573
+      sp_teleporting_17: -6047073808356263147
+      sp_teleporting_18: -1641425611206379731
+      sp_teleporting_19: -413823439614156023
+      sp_teleporting_2: 4334121593300475962
+      sp_teleporting_20: -2769471984529144671
+      sp_teleporting_21: 4602906355651720342
+      sp_teleporting_22: 2313975203853388192
+      sp_teleporting_23: 1806521171229817332
+      sp_teleporting_24: 5375357385658486693
+      sp_teleporting_25: 1044583679279541132
+      sp_teleporting_26: -3701633269302237083
+      sp_teleporting_27: -6398008244307623453
+      sp_teleporting_28: -6831004435523408512
+      sp_teleporting_29: 3657477526196408635
+      sp_teleporting_3: 4251227767618923904
+      sp_teleporting_30: -3210683838179832898
+      sp_teleporting_31: -2376375589034081850
+      sp_teleporting_4: 3695391217995823608
+      sp_teleporting_5: 553826594887280656
+      sp_teleporting_6: 5631152153707429901
+      sp_teleporting_7: -4327050836131929749
+      sp_teleporting_8: -1140236707364673072
+      sp_teleporting_9: -6065563794532716998
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
