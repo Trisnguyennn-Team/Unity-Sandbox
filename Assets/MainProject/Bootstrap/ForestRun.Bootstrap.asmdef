@@ -1,0 +1,18 @@
+{
+    "name": "ForestRun.Bootstrap",
+    "rootNamespace": "",
+    "references": [
+        "GUID:3ee81175436d5654399d528d65c046dd",
+        "GUID:ad3c724832741614287ed8ed1cfbba56",
+        "GUID:c1dd57b3b43a28d4a8dd2c4e94e9cb1d"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "ForestRun.Presentation",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ad3c724832741614287ed8ed1cfbba56"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
